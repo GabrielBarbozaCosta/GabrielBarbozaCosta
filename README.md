@@ -4,13 +4,13 @@
 
 Atuo na sustentação operacional de TI, suporte técnico e administração de ambientes corporativos (**Microsoft 365**, **Exchange Admin Center**, **Microsoft Defender** e **RDS**), com formação oficial Microsoft (**MS-900** e **MS-102**).
 
-Atualmente, direciono minha evolução técnica para **fluxos end-to-end**, **automações**, **Inteligência Artificial (IA)** e **desenvolvimento**, revisando e aprofundando continuamente minha base para conectar operação de TI e tecnologia.
+Atualmente, direciono minha evolução técnica para **fluxos end-to-end**, **automações**, **IA aplicada** e **desenvolvimento**, revisando e aprofundando continuamente minha base para conectar operação de TI e tecnologia.
 
 ---
 
 #### Foco atual
 - Construção de **automações** e **fluxos end-to-end** aplicados a rotinas reais
-- Exploração prática de **Inteligência Artificial (IA)** no dia a dia técnico
+- Exploração prática de **IA aplicada** no dia a dia técnico e em desenvolvimento assistido por IA
 - Revisão e aprofundamento contínuo em desenvolvimento e bancos de dados
 
 ---
